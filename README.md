@@ -1,2 +1,3 @@
-# mini-project-planner-1m9u
-Automated issue comment bot repository
+# Mini Project Planner 1M9U
+
+Automated issue comment bot repository.
